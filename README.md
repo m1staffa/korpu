@@ -15,7 +15,7 @@ Dostunun kompüterinə ID ilə qoşul, ekranını gör və icazə versə, idarə
 Proqram rəqəmsal imzasızdır, Windows xəbərdarlıq göstərə bilər. Yalnız buradan yüklə və kodu tutuşdur:
 
 ```text
-SHA-256: a82123beda81e3d6268d0cec873adcf46162019486315313360b1563e2e61b6d
+SHA-256: bae13d5c31830df8949c7bdc903257fb028e65b61963f1c47a37c3b5a3c4f64f
 ```
 
 Tanımadığın adamın qoşulma sorğusunu qəbul etmə. Sessiyanı dərhal kəsmək: **Ctrl+Shift+F12**.
