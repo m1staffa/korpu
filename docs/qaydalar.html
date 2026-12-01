@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Körpü: qaydalar və məxfilik</title>
+<meta name="description" content="Körpü proqramının istifadə qaydaları və məxfilik siyasəti.">
+<meta name="theme-color" content="#12201f">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#esas">Məzmuna keç</a>
+<nav aria-label="Əsas"><a class="logo" href="./">Körpü</a><a href="./#tehlukesizlik">Təhlükəsizlik</a><a href="./#suallar">Suallar</a><a class="btn small" href="./#yukle">Yüklə</a></nav>
+
+<main id="esas" class="doc">
+<section>
+  <h1>Qaydalar və məxfilik</h1>
+  <p class="lead">Son yenilənmə: 1 dekabr 2026. Körpü pulsuz, şəxsi layihədir; qısa və aydın yazmağa çalışmışıq.</p>
+</section>
+
+<section>
+  <h2>İstifadə qaydaları</h2>
+  <ol class="rules">
+    <li><b>Yalnız razılıqla.</b> Başqasının kompüterinə yalnız o, sorğunu özü qəbul etdikdən sonra qoşulun. Körpü hər qoşulmada icazə soruşur, bunu aldatmaq qadağandır.</li>
+    <li><b>Dələduzluq qadağandır.</b> Özünü bank, polis, mobil operator, texniki dəstək və ya dövlət qurumu kimi təqdim edib qoşulmaq, pul, kart, parol və şəxsi məlumat əldə etmək qadağandır.</li>
+    <li><b>Qanunsuz istifadə qadağandır:</b> izləmə, məlumat oğurluğu, zərərli proqram yaymaq, başqasının hesablarına girmək.</li>
+    <li><b>Spam qadağandır.</b> Tanımadığınız ID-lərə toplu sorğu göndərmək limitlərlə bloklanır.</li>
+    <li>Qaydaları pozan ID-ləri xəbərdarlıqsız bağlaya bilərik.</li>
+    <li>Proqram "olduğu kimi" verilir. Elə istifadə edin ki, nəsə alınmasa da zərər görməyəsiniz: vacib faylların ehtiyat nüsxəsini saxlayın.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Kimsə sizi aldatmağa çalışırsa</h2>
+  <p>Tanımadığınız ID-dən sorğu gələndə Körpü sizi xəbərdar edir. Sorğu pəncərəsindəki <b>Blokla</b> düyməsi həmin ID-nin sorğularını həmişəlik dayandırır. <b>Ayarlar → Təhlükəsizlik</b> bölməsində "yalnız tanışlardan sorğu qəbul et" seçimini aça bilərsiniz. Artıq qoşulubsa: <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>F12</kbd> ilə dərhal kəsin, interneti ayırın, parollarınızı başqa cihazdan dəyişin və bankınıza xəbər verin.</p>
+</section>
+
+<section>
+  <h2>Məxfilik</h2>
+  <h3>Serverdə nə saxlanır</h3>
+  <ul class="rules">
+    <li>ID-niz və kompüterinizin gizli açarının <b>hash</b>-i (açarın özü yox).</li>
+    <li>Proqramda yazdığınız ad və son qoşulma <b>günü</b>.</li>
+    <li>Status seçiminiz (onlayn, oflayn, gizli).</li>
+    <li>Sorğusunu qəbul etdiyiniz ID-lər (tanışlar) və blokladığınız ID-lər.</li>
+  </ul>
+  <h3>Nə saxlanmır</h3>
+  <ul class="rules">
+    <li><b>Ekran görüntüsü, səs, siçan və klaviatura hərəkətləri, söhbət və fayllar.</b> Bunlar şifrələnmiş WebRTC kanalı ilə mümkün olduqda iki kompüter arasında birbaşa gedir. Birbaşa alınmayanda şifrəli halda serverimizdən ötürülür, amma oxunmur və yazılmır.</li>
+    <li>IP ünvanınız yalnız sui-istifadə limitləri üçün yaddaşda qısa müddət saxlanır, diskə yazılmır.</li>
+  </ul>
+  <h3>Üçüncü tərəflər</h3>
+  <ul class="rules">
+    <li><b>GitHub:</b> proqram və bu sayt GitHub-dan yüklənir, yenilənmə yoxlaması GitHub-a sorğu göndərir.</li>
+    <li><b>Google STUN:</b> birbaşa bağlantı qurmaq üçün IP ünvanınız Google-un STUN serverinə görünür.</li>
+    <li><b>Hetzner:</b> serverimiz Almaniyada, Hetzner data mərkəzindədir.</li>
+  </ul>
+  <p>Kuki, reklam izləyicisi və analitika yoxdur.</p>
+  <h3>Məlumatın silinməsi</h3>
+  <p>ID-nizin və ona bağlı məlumatın silinməsini istəyirsinizsə, <a href="https://github.com/m1staffa/korpu/issues">GitHub səhifəmizdə</a> ID-nizi yazaraq müraciət edin.</p>
+</section>
+</main>
+<footer>Körpü · <a href="./">Ana səhifə</a> · Bu sayt kuki və izləmə kodu işlətmir.</footer>
+</body>
+</html>

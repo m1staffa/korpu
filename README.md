@@ -11,13 +11,15 @@ Quraşdırmadan: [portativ ZIP](https://github.com/m1staffa/korpu/releases/lates
 ![Körpünün ana pəncərəsi](docs/img/ana.png)
 
 1. `Korpu-Setup.exe`-ni aç: bir kliklə quraşdırılır (admin lazım deyil), sonra hər dəfə bir anda açılır.
-2. **Ayarlar → Server açarı** yerinə səni dəvət edən dostun verdiyi açarı yaz.
+2. Proqram açılan kimi 9 rəqəmli ID-ni verir. Qeydiyyat və açar lazım deyil.
 3. Dostunun ID-sini yaz və **Qoşul** bas.
 
 Proqram rəqəmsal imzasızdır, Windows xəbərdarlıq göstərə bilər. Yalnız buradan yüklə və kodu tutuşdur:
 
 ```text
-SHA-256 (Korpu-Setup.exe): 6da17eee4c633a2c5b15fae1c8d76bb785adab3be8c9690f72164c5a17c42b4e
+SHA-256 (Korpu-Setup.exe): 2bf04d475469ee87848160764cf35451d4b06dbe5375f18590f0c98d3f50707e
 ```
 
 Tanımadığın adamın qoşulma sorğusunu qəbul etmə. Sessiyanı dərhal kəsmək: **Ctrl+Shift+F12**.
+
+[Qaydalar və məxfilik](https://m1staffa.github.io/korpu/qaydalar.html)
