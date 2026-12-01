@@ -20,7 +20,7 @@
 <section class="hero">
   <h1>Dostunun kompüterinə körpü sal</h1>
   <p class="lead">ID-ni yaz, dostun qəbul etsin, ekranını gör və icazə versə, idarə et. Vaxt limiti yoxdur.</p>
-  <p class="cta"><a class="btn" href="https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Windows.zip">Windows üçün yüklə</a><span>0.1.9 · 103 MB · quraşdırmasız</span></p>
+  <p class="cta"><a class="btn" href="https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Setup.exe">Windows üçün yüklə</a><span>0.2.0 · 108 MB · bir kliklə quraşdırılır</span></p>
   <svg class="bridge" viewBox="0 0 1000 300" role="img" aria-label="İki kompüter arasında körpü">
     <path class="cables" d="M200 218V180M260 218V141M320 218V112M380 218V92M440 218V80M500 218V76M560 218V80M620 218V92M680 218V112M740 218V141M800 218V180"/>
     <path class="arc" d="M150 218C290 28 710 28 850 218"/><path class="deck" d="M40 218H960"/>
@@ -33,7 +33,7 @@
 <section id="nece">
   <h2>Üç addım</h2>
   <ol class="steps">
-    <li><h3>Yüklə və aç</h3><p>ZIP-i çıxar, <b>Korpu</b> faylını aç. Quraşdırma və qeydiyyat yoxdur.</p></li>
+    <li><h3>Quraşdır</h3><p><b>Korpu-Setup.exe</b>-ni aç: bir kliklə quraşdırılır, admin lazım deyil. Masaüstündə Körpü ikonu yaranır.</p></li>
     <li><h3>Açarı bir dəfə yaz</h3><p><b>Ayarlar → Server açarı</b> yerinə səni dəvət edən dostun verdiyi açarı yapışdır.</p></li>
     <li><h3>ID ilə qoşul</h3><p>Dostunun ID-sini (məsələn 1 0507 2005) yaz və <b>Qoşul</b> bas. O, qəbul edəndə ekranı görünür.</p></li>
   </ol>
@@ -74,6 +74,7 @@
   <details><summary>Windows niyə xəbərdarlıq edir?</summary><p>Proqramın hələ rəqəmsal imzası yoxdur. Faylı yalnız bu saytdan yüklə və aşağıdakı SHA-256 kodunu tutuşdur. Kod fərqlidirsə, açma.</p></details>
   <details><summary>Görüntü donur, nə edim?</summary><p>Ekranını paylaşan tərəfdə kabel və ya 5 GHz Wi-Fi işlət, böyük yükləmələri dayandır. Yuxarıda göstərilən gecikmə (ms) nə qədər azdırsa, o qədər yaxşıdır.</p></details>
   <details><summary>Yeni versiyanı necə alım?</summary><p>0.1.2-dən başlayaraq <b>Ayarlar → Yenilənmə → Yenilə</b> bas. Proqram yeni versiyanı yükləyib özü yenidən açılır. 0.1.1 işlədirsənsə, bir dəfə buradan yüklə.</p></details>
+  <details><summary>Niyə quraşdırıcı?</summary><p>Quraşdırılmış Körpü bir anda açılır. Portativ versiya isə hər açılışda özünü bir neçə saniyə çıxarır. Ayarlar və ID quraşdırandan sonra da qalır, yeniləmələr proqramın içindən gəlir.</p></details>
   <details><summary>Telefonda və Mac-də işləyir?</summary><p>Hələlik yalnız 64 bit Windows 10 və 11 üçündür.</p></details>
   <details><summary>Tünd Windows təsdiq pəncərəsini idarə etmək olur?</summary><p>Yox. Həmin pəncərəni kompüterin sahibi özü təsdiqləməlidir.</p></details>
   <details><summary>Bir ekrana neçə nəfər baxa bilər?</summary><p>Hələlik eyni anda bir nəfər.</p></details>
@@ -82,9 +83,10 @@
 <section id="yukle" class="get">
   <h2>Körpünü yüklə</h2>
   <p>Sınaq versiyasıdır, pulsuzdur. Windows 10/11, 64 bit.</p>
-  <p class="cta"><a class="btn" href="https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Windows.zip">Korpu-Windows.zip</a><span>103 MB</span></p>
-  <p class="hash">SHA-256<code id="sha">5625ef8bc14b6ac99c578ab819e07db9c314d11456d6b480fdb446b6e79556f0</code></p>
-  <p class="hash">Yoxlamaq üçün PowerShell-də<code>Get-FileHash .\Korpu-Windows.zip</code></p>
+  <p class="cta"><a class="btn" href="https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Setup.exe">Korpu-Setup.exe</a><span>108 MB</span></p>
+  <p class="hash">SHA-256<code id="sha">6da17eee4c633a2c5b15fae1c8d76bb785adab3be8c9690f72164c5a17c42b4e</code></p>
+  <p class="hash">Yoxlamaq üçün PowerShell-də<code>Get-FileHash .\Korpu-Setup.exe</code></p>
+  <p class="hash">Quraşdırmadan işlətmək istəyirsənsə: <a href="https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Windows.zip">portativ ZIP</a> (hər açılışda bir neçə saniyə gözləyir).</p>
 </section>
 </main>
 <footer>Körpü 0.1.9. Bu sayt kuki və izləmə kodu işlətmir.</footer>

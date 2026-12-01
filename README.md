@@ -4,18 +4,20 @@ Dostunun kompüterinə ID ilə qoşul, ekranını gör və icazə versə, idarə
 
 ## [Sayta keç: təlimat və məlumat](https://m1staffa.github.io/korpu/)
 
-## [Proqramı yüklə (ZIP, 103 MB)](https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Windows.zip)
+## [Proqramı yüklə (Korpu-Setup.exe, 108 MB)](https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Setup.exe)
+
+Quraşdırmadan: [portativ ZIP](https://github.com/m1staffa/korpu/releases/latest/download/Korpu-Windows.zip) (hər açılışda bir neçə saniyə gözləyir).
 
 ![Körpünün ana pəncərəsi](docs/img/ana.png)
 
-1. ZIP-i çıxar, `Korpu.exe` faylını aç.
+1. `Korpu-Setup.exe`-ni aç: bir kliklə quraşdırılır (admin lazım deyil), sonra hər dəfə bir anda açılır.
 2. **Ayarlar → Server açarı** yerinə səni dəvət edən dostun verdiyi açarı yaz.
 3. Dostunun ID-sini yaz və **Qoşul** bas.
 
 Proqram rəqəmsal imzasızdır, Windows xəbərdarlıq göstərə bilər. Yalnız buradan yüklə və kodu tutuşdur:
 
 ```text
-SHA-256: 5625ef8bc14b6ac99c578ab819e07db9c314d11456d6b480fdb446b6e79556f0
+SHA-256 (Korpu-Setup.exe): 6da17eee4c633a2c5b15fae1c8d76bb785adab3be8c9690f72164c5a17c42b4e
 ```
 
 Tanımadığın adamın qoşulma sorğusunu qəbul etmə. Sessiyanı dərhal kəsmək: **Ctrl+Shift+F12**.
