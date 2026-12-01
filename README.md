@@ -17,7 +17,7 @@ Quraşdırmadan: [portativ ZIP](https://github.com/m1staffa/korpu/releases/lates
 Proqram rəqəmsal imzasızdır, Windows xəbərdarlıq göstərə bilər. Yalnız buradan yüklə və kodu tutuşdur:
 
 ```text
-SHA-256 (Korpu-Setup.exe): ce6e5c08614588c457c9993a2e487e8002d0067349f8ed151dfbd67f8ded769d
+SHA-256 (Korpu-Setup.exe): f3e5cddf001174e7f5f69dcc052defcbb420d7ebdf58572824204cc32331d91a
 ```
 
 Tanımadığın adamın qoşulma sorğusunu qəbul etmə. Sessiyanı dərhal kəsmək: **Ctrl+Shift+F12**.
